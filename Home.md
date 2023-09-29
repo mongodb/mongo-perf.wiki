@@ -1,1 +1,1 @@
-Welcome to the mongo-perf wiki!
+Welcome to the mongo-perf wiki.
